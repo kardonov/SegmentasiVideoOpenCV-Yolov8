@@ -111,7 +111,7 @@ Kelas yang dipilih secara bawaan: person, bicycle, car, motorcycle, bus, truck.
 
 ## Penulis
 
-Dicka Y Kardono, M.Kom. — Dosen dan Ketua Program Studi Informatika, Universitas Islam Darul 'Ulum (UNISDA) Lamongan.
+Dicka Y Kardono, M.Kom. — Dosen Program Studi Informatika, Universitas Islam Darul 'Ulum (UNISDA) Lamongan.
 
 - LinkedIn: <https://linkedin.com/in/dicka-kardonov>
 - Portofolio Streamlit: <https://share.streamlit.io/user/kardonov>
